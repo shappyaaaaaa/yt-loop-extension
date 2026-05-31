@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Single Loop",
+  "version": "1.0",
+  "description": "单曲循环 YouTube 视频",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
